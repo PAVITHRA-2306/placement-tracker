@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Placement Tracker</h2>
+
+<input type="text" id="company" placeholder="Company Name">
+
+<select id="status">
+    <option>Applied</option>
+    <option>Test</option>
+    <option>Interview</option>
+    <option>Selected</option>
+</select>
+
+<button onclick="addData()">Add</button>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Company</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
